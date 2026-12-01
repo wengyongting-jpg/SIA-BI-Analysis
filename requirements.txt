@@ -1,0 +1,9 @@
+# Only needed to regenerate data/SIA初始数据_补全.xlsx
+# (scripts/build_star_schema_xlsx.py). All other scripts use the Python
+# standard library only.
+#
+# Re-extracting the PDFs (scripts/extract_opstats.py) additionally requires the
+# poppler-utils system package, which provides `pdftotext` and is not a pip
+# package. The extracted CSVs and data/sia.db are already committed, so
+# reproduction does not require poppler.
+openpyxl>=3.0

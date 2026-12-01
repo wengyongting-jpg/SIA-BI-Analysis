@@ -1,0 +1,10 @@
+MetricKey,MetricLabel,Category,Unit,IsPercent,BetterDirection,FormatString
+PAX,Passengers carried,Volume,thousand pax,0,Higher,"#,##0"
+RPK,Revenue passenger-km (RPK),Volume,million pkm,0,Higher,"#,##0.0"
+ASK,Available seat-km (ASK),Capacity,million skm,0,Higher,"#,##0.0"
+PLF,Passenger load factor (published),Load,%,1,Higher,0.0%
+YIELD,Passenger yield,Pricing,cents/pkm,0,Higher,0.0
+RASK,RASK (published),Pricing,cents/ask,0,Higher,0.0
+UC,Passenger unit cost,Cost,cents/ask,0,Lower,0.0
+UCXF,Unit cost ex-fuel,Cost,cents/ask,0,Lower,0.0
+BELF,Break-even load factor (published),Break-even,%,1,Lower,0.0%

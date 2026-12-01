@@ -1,0 +1,191 @@
+month_start,basis,region_key,lf,reported_change_pp,source_file
+2025-04-01,current,East Asia,0.88,2.6,opstats-apr25.pdf
+2024-04-01,prior_year_col,East Asia,0.854,,opstats-apr25.pdf
+2025-04-01,current,Americas,0.885,1.1,opstats-apr25.pdf
+2024-04-01,prior_year_col,Americas,0.874,,opstats-apr25.pdf
+2025-04-01,current,Europe,0.828,-2.7,opstats-apr25.pdf
+2024-04-01,prior_year_col,Europe,0.855,,opstats-apr25.pdf
+2025-04-01,current,South West Pacific,0.908,0.1,opstats-apr25.pdf
+2024-04-01,prior_year_col,South West Pacific,0.907,,opstats-apr25.pdf
+2025-04-01,current,West Asia & Africa,0.854,2.2,opstats-apr25.pdf
+2024-04-01,prior_year_col,West Asia & Africa,0.832,,opstats-apr25.pdf
+2026-04-01,current,East Asia,0.865,-1.5,opstats-apr26.pdf
+2025-04-01,prior_year_col,East Asia,0.88,,opstats-apr26.pdf
+2026-04-01,current,Americas,0.905,2.0,opstats-apr26.pdf
+2025-04-01,prior_year_col,Americas,0.885,,opstats-apr26.pdf
+2026-04-01,current,Europe,0.877,4.9,opstats-apr26.pdf
+2025-04-01,prior_year_col,Europe,0.828,,opstats-apr26.pdf
+2026-04-01,current,South West Pacific,0.872,-3.6,opstats-apr26.pdf
+2025-04-01,prior_year_col,South West Pacific,0.908,,opstats-apr26.pdf
+2026-04-01,current,West Asia & Africa,0.883,2.9,opstats-apr26.pdf
+2025-04-01,prior_year_col,West Asia & Africa,0.854,,opstats-apr26.pdf
+2025-08-01,current,East Asia,0.851,5.1,opstats-aug25.pdf
+2024-08-01,prior_year_col,East Asia,0.8,,opstats-aug25.pdf
+2025-08-01,current,Americas,0.887,0.1,opstats-aug25.pdf
+2024-08-01,prior_year_col,Americas,0.886,,opstats-aug25.pdf
+2025-08-01,current,Europe,0.874,-1.3,opstats-aug25.pdf
+2024-08-01,prior_year_col,Europe,0.887,,opstats-aug25.pdf
+2025-08-01,current,South West Pacific,0.889,2.0,opstats-aug25.pdf
+2024-08-01,prior_year_col,South West Pacific,0.869,,opstats-aug25.pdf
+2025-08-01,current,West Asia & Africa,0.852,3.8,opstats-aug25.pdf
+2024-08-01,prior_year_col,West Asia & Africa,0.814,,opstats-aug25.pdf
+2026-08-01,current,East Asia,0.839,-1.2,opstats-aug26.pdf
+2025-08-01,prior_year_col,East Asia,0.851,,opstats-aug26.pdf
+2026-08-01,current,Americas,0.878,-0.9,opstats-aug26.pdf
+2025-08-01,prior_year_col,Americas,0.887,,opstats-aug26.pdf
+2026-08-01,current,Europe,0.823,-5.1,opstats-aug26.pdf
+2025-08-01,prior_year_col,Europe,0.874,,opstats-aug26.pdf
+2026-08-01,current,South West Pacific,0.852,-3.7,opstats-aug26.pdf
+2025-08-01,prior_year_col,South West Pacific,0.889,,opstats-aug26.pdf
+2026-08-01,current,West Asia & Africa,0.882,3.0,opstats-aug26.pdf
+2025-08-01,prior_year_col,West Asia & Africa,0.852,,opstats-aug26.pdf
+2025-12-01,current,East Asia,0.907,0.7,opstats-dec25.pdf
+2024-12-01,prior_year_col,East Asia,0.9,,opstats-dec25.pdf
+2025-12-01,current,Americas,0.894,0.5,opstats-dec25.pdf
+2024-12-01,prior_year_col,Americas,0.889,,opstats-dec25.pdf
+2025-12-01,current,Europe,0.803,-2.3,opstats-dec25.pdf
+2024-12-01,prior_year_col,Europe,0.826,,opstats-dec25.pdf
+2025-12-01,current,South West Pacific,0.889,-2.2,opstats-dec25.pdf
+2024-12-01,prior_year_col,South West Pacific,0.911,,opstats-dec25.pdf
+2025-12-01,current,West Asia & Africa,0.895,0.0,opstats-dec25.pdf
+2024-12-01,prior_year_col,West Asia & Africa,0.895,,opstats-dec25.pdf
+2026-02-01,current,East Asia,0.856,-1.0,opstats-feb26.pdf
+2025-02-01,prior_year_col,East Asia,0.866,,opstats-feb26.pdf
+2026-02-01,current,Americas,0.871,3.2,opstats-feb26.pdf
+2025-02-01,prior_year_col,Americas,0.839,,opstats-feb26.pdf
+2026-02-01,current,Europe,0.797,0.6,opstats-feb26.pdf
+2025-02-01,prior_year_col,Europe,0.791,,opstats-feb26.pdf
+2026-02-01,current,South West Pacific,0.882,-3.4,opstats-feb26.pdf
+2025-02-01,prior_year_col,South West Pacific,0.916,,opstats-feb26.pdf
+2026-02-01,current,West Asia & Africa,0.84,-3.4,opstats-feb26.pdf
+2025-02-01,prior_year_col,West Asia & Africa,0.874,,opstats-feb26.pdf
+2026-01-01,current,East Asia,0.857,1.2,opstats-jan26.pdf
+2025-01-01,prior_year_col,East Asia,0.845,,opstats-jan26.pdf
+2026-01-01,current,Americas,0.894,1.8,opstats-jan26.pdf
+2025-01-01,prior_year_col,Americas,0.876,,opstats-jan26.pdf
+2026-01-01,current,Europe,0.792,-3.8,opstats-jan26.pdf
+2025-01-01,prior_year_col,Europe,0.83,,opstats-jan26.pdf
+2026-01-01,current,South West Pacific,0.913,-2.4,opstats-jan26.pdf
+2025-01-01,prior_year_col,South West Pacific,0.937,,opstats-jan26.pdf
+2026-01-01,current,West Asia & Africa,0.874,-1.2,opstats-jan26.pdf
+2025-01-01,prior_year_col,West Asia & Africa,0.886,,opstats-jan26.pdf
+2025-07-01,current,East Asia,0.836,6.7,opstats-jul25.pdf
+2024-07-01,prior_year_col,East Asia,0.769,,opstats-jul25.pdf
+2025-07-01,current,Americas,0.905,0.4,opstats-jul25.pdf
+2024-07-01,prior_year_col,Americas,0.901,,opstats-jul25.pdf
+2025-07-01,current,Europe,0.871,-1.0,opstats-jul25.pdf
+2024-07-01,prior_year_col,Europe,0.881,,opstats-jul25.pdf
+2025-07-01,current,South West Pacific,0.934,3.4,opstats-jul25.pdf
+2024-07-01,prior_year_col,South West Pacific,0.9,,opstats-jul25.pdf
+2025-07-01,current,West Asia & Africa,0.841,2.6,opstats-jul25.pdf
+2024-07-01,prior_year_col,West Asia & Africa,0.815,,opstats-jul25.pdf
+2026-07-01,current,East Asia,0.809,-2.7,opstats-jul26.pdf
+2025-07-01,prior_year_col,East Asia,0.836,,opstats-jul26.pdf
+2026-07-01,current,Americas,0.892,-1.3,opstats-jul26.pdf
+2025-07-01,prior_year_col,Americas,0.905,,opstats-jul26.pdf
+2026-07-01,current,Europe,0.845,-2.6,opstats-jul26.pdf
+2025-07-01,prior_year_col,Europe,0.871,,opstats-jul26.pdf
+2026-07-01,current,South West Pacific,0.864,-7.0,opstats-jul26.pdf
+2025-07-01,prior_year_col,South West Pacific,0.934,,opstats-jul26.pdf
+2026-07-01,current,West Asia & Africa,0.879,3.8,opstats-jul26.pdf
+2025-07-01,prior_year_col,West Asia & Africa,0.841,,opstats-jul26.pdf
+2025-06-01,current,East Asia,0.869,3.7,opstats-jun25.pdf
+2024-06-01,prior_year_col,East Asia,0.832,,opstats-jun25.pdf
+2025-06-01,current,Americas,0.909,-0.2,opstats-jun25.pdf
+2024-06-01,prior_year_col,Americas,0.911,,opstats-jun25.pdf
+2025-06-01,current,Europe,0.864,-1.0,opstats-jun25.pdf
+2024-06-01,prior_year_col,Europe,0.874,,opstats-jun25.pdf
+2025-06-01,current,South West Pacific,0.905,-0.8,opstats-jun25.pdf
+2024-06-01,prior_year_col,South West Pacific,0.913,,opstats-jun25.pdf
+2025-06-01,current,West Asia & Africa,0.847,0.6,opstats-jun25.pdf
+2024-06-01,prior_year_col,West Asia & Africa,0.841,,opstats-jun25.pdf
+2026-06-01,current,East Asia,0.849,-2.0,opstats-jun26.pdf
+2025-06-01,prior_year_col,East Asia,0.869,,opstats-jun26.pdf
+2026-06-01,current,Americas,0.901,-0.8,opstats-jun26.pdf
+2025-06-01,prior_year_col,Americas,0.909,,opstats-jun26.pdf
+2026-06-01,current,Europe,0.855,-0.9,opstats-jun26.pdf
+2025-06-01,prior_year_col,Europe,0.864,,opstats-jun26.pdf
+2026-06-01,current,South West Pacific,0.864,-4.1,opstats-jun26.pdf
+2025-06-01,prior_year_col,South West Pacific,0.905,,opstats-jun26.pdf
+2026-06-01,current,West Asia & Africa,0.881,3.4,opstats-jun26.pdf
+2025-06-01,prior_year_col,West Asia & Africa,0.847,,opstats-jun26.pdf
+2026-03-01,current,East Asia,0.882,2.4,opstats-mar26.pdf
+2025-03-01,prior_year_col,East Asia,0.858,,opstats-mar26.pdf
+2026-03-01,current,Americas,0.942,7.9,opstats-mar26.pdf
+2025-03-01,prior_year_col,Americas,0.863,,opstats-mar26.pdf
+2026-03-01,current,Europe,0.935,13.8,opstats-mar26.pdf
+2025-03-01,prior_year_col,Europe,0.797,,opstats-mar26.pdf
+2026-03-01,current,South West Pacific,0.882,2.4,opstats-mar26.pdf
+2025-03-01,prior_year_col,South West Pacific,0.858,,opstats-mar26.pdf
+2026-03-01,current,West Asia & Africa,0.884,6.3,opstats-mar26.pdf
+2025-03-01,prior_year_col,West Asia & Africa,0.821,,opstats-mar26.pdf
+2025-05-01,current,East Asia,0.862,2.5,opstats-may25.pdf
+2024-05-01,prior_year_col,East Asia,0.837,,opstats-may25.pdf
+2025-05-01,current,Americas,0.881,-0.7,opstats-may25.pdf
+2024-05-01,prior_year_col,Americas,0.888,,opstats-may25.pdf
+2025-05-01,current,Europe,0.812,-3.3,opstats-may25.pdf
+2024-05-01,prior_year_col,Europe,0.845,,opstats-may25.pdf
+2025-05-01,current,South West Pacific,0.88,-0.3,opstats-may25.pdf
+2024-05-01,prior_year_col,South West Pacific,0.883,,opstats-may25.pdf
+2025-05-01,current,West Asia & Africa,0.838,-0.3,opstats-may25.pdf
+2024-05-01,prior_year_col,West Asia & Africa,0.841,,opstats-may25.pdf
+2026-05-01,current,East Asia,0.843,-1.9,opstats-may26.pdf
+2025-05-01,prior_year_col,East Asia,0.862,,opstats-may26.pdf
+2026-05-01,current,Americas,0.893,1.2,opstats-may26.pdf
+2025-05-01,prior_year_col,Americas,0.881,,opstats-may26.pdf
+2026-05-01,current,Europe,0.823,1.1,opstats-may26.pdf
+2025-05-01,prior_year_col,Europe,0.812,,opstats-may26.pdf
+2026-05-01,current,South West Pacific,0.829,-5.1,opstats-may26.pdf
+2025-05-01,prior_year_col,South West Pacific,0.88,,opstats-may26.pdf
+2026-05-01,current,West Asia & Africa,0.879,4.1,opstats-may26.pdf
+2025-05-01,prior_year_col,West Asia & Africa,0.838,,opstats-may26.pdf
+2025-11-01,current,East Asia,0.909,1.9,opstats-nov25.pdf
+2024-11-01,prior_year_col,East Asia,0.89,,opstats-nov25.pdf
+2025-11-01,current,Americas,0.891,3.0,opstats-nov25.pdf
+2024-11-01,prior_year_col,Americas,0.861,,opstats-nov25.pdf
+2025-11-01,current,Europe,0.777,-1.9,opstats-nov25.pdf
+2024-11-01,prior_year_col,Europe,0.796,,opstats-nov25.pdf
+2025-11-01,current,South West Pacific,0.886,-2.4,opstats-nov25.pdf
+2024-11-01,prior_year_col,South West Pacific,0.91,,opstats-nov25.pdf
+2025-11-01,current,West Asia & Africa,0.856,-3.3,opstats-nov25.pdf
+2024-11-01,prior_year_col,West Asia & Africa,0.889,,opstats-nov25.pdf
+2025-10-01,current,East Asia,0.872,1.8,opstats-oct25.pdf
+2024-10-01,prior_year_col,East Asia,0.854,,opstats-oct25.pdf
+2025-10-01,current,Americas,0.89,3.6,opstats-oct25.pdf
+2024-10-01,prior_year_col,Americas,0.854,,opstats-oct25.pdf
+2025-10-01,current,Europe,0.839,0.0,opstats-oct25.pdf
+2024-10-01,prior_year_col,Europe,0.839,,opstats-oct25.pdf
+2025-10-01,current,South West Pacific,0.906,-1.8,opstats-oct25.pdf
+2024-10-01,prior_year_col,South West Pacific,0.924,,opstats-oct25.pdf
+2025-10-01,current,West Asia & Africa,0.838,0.7,opstats-oct25.pdf
+2024-10-01,prior_year_col,West Asia & Africa,0.831,,opstats-oct25.pdf
+2026-10-01,current,East Asia,0.87,-0.2,opstats-oct26.pdf
+2025-10-01,prior_year_col,East Asia,0.872,,opstats-oct26.pdf
+2026-10-01,current,Americas,0.89,0.0,opstats-oct26.pdf
+2025-10-01,prior_year_col,Americas,0.89,,opstats-oct26.pdf
+2026-10-01,current,Europe,0.827,-1.2,opstats-oct26.pdf
+2025-10-01,prior_year_col,Europe,0.839,,opstats-oct26.pdf
+2026-10-01,current,South West Pacific,0.896,-1.0,opstats-oct26.pdf
+2025-10-01,prior_year_col,South West Pacific,0.906,,opstats-oct26.pdf
+2026-10-01,current,West Asia & Africa,0.88,4.2,opstats-oct26.pdf
+2025-10-01,prior_year_col,West Asia & Africa,0.838,,opstats-oct26.pdf
+2025-09-01,current,East Asia,0.837,3.5,opstats-sep25.pdf
+2024-09-01,prior_year_col,East Asia,0.802,,opstats-sep25.pdf
+2025-09-01,current,Americas,0.842,-2.1,opstats-sep25.pdf
+2024-09-01,prior_year_col,Americas,0.863,,opstats-sep25.pdf
+2025-09-01,current,Europe,0.889,-1.6,opstats-sep25.pdf
+2024-09-01,prior_year_col,Europe,0.905,,opstats-sep25.pdf
+2025-09-01,current,South West Pacific,0.905,-0.8,opstats-sep25.pdf
+2024-09-01,prior_year_col,South West Pacific,0.913,,opstats-sep25.pdf
+2025-09-01,current,West Asia & Africa,0.823,2.0,opstats-sep25.pdf
+2024-09-01,prior_year_col,West Asia & Africa,0.803,,opstats-sep25.pdf
+2026-09-01,current,East Asia,0.824,-1.3,opstats-sep26.pdf
+2025-09-01,prior_year_col,East Asia,0.837,,opstats-sep26.pdf
+2026-09-01,current,Americas,0.862,2.0,opstats-sep26.pdf
+2025-09-01,prior_year_col,Americas,0.842,,opstats-sep26.pdf
+2026-09-01,current,Europe,0.869,-2.0,opstats-sep26.pdf
+2025-09-01,prior_year_col,Europe,0.889,,opstats-sep26.pdf
+2026-09-01,current,South West Pacific,0.883,-2.2,opstats-sep26.pdf
+2025-09-01,prior_year_col,South West Pacific,0.905,,opstats-sep26.pdf
+2026-09-01,current,West Asia & Africa,0.869,4.6,opstats-sep26.pdf
+2025-09-01,prior_year_col,West Asia & Africa,0.823,,opstats-sep26.pdf

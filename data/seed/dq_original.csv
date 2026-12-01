@@ -1,0 +1,5 @@
+Check,Result,Threshold,Status,Comment
+PLF: RPK/ASK vs published – max |diff| across 8 periods (pp),0.041879,0.1,PASS,Ties out; publisher's PLF = RPK/ASK.
+RASK: Yield×PLF vs published RASK – max |diff| (c/ask),0.056529,0.1,PASS,Within one-decimal rounding of inputs. Q1 RASK not published (N/A).
+BELF: Unit cost / Yield vs published – max |diff| (pp),0.047541,0.3,PASS,Company definition (unit cost ÷ yield) confirmed; small gaps = rounding.
+1H FY26/27: SIA + Scoot derived passenger revenue vs SIA Group official passenger flown revenue (% diff),0.001423,0.005,PASS,Cross-brand reconciliation OK (SIA and Scoot are NOT mixed in KPIs; used here only as a check).

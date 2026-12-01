@@ -1,0 +1,14 @@
+﻿check_id,check_name,result,threshold,status,comment
+1,"PLF: RPK/ASK vs published, max |diff| across 8 periods (pp)",0.04187919919329541,0.1,PASS,Published PLF equals RPK/ASK within rounding.
+2,"RASK: yield x PLF vs published RASK, max |diff| (c/ask)",0.05652863109257389,0.1,PASS,"Within one-decimal rounding of inputs. Q1 RASK is not published (NULL, excluded)."
+3,"Break-even LF: unit cost / yield vs published, max |diff| (pp)",0.047540983606564335,0.3,PASS,Company definition (unit cost / yield) confirmed.
+4,1H FY26/27: SIA + Scoot derived passenger revenue vs Group passenger flown revenue (% diff),0.0014227927432655108,0.005,PASS,Used only as a check. SIA and Scoot are never mixed in KPIs.
+5,1H FY25/26: same reconciliation (% diff),9.066392705792126e-05,0.005,PASS,Used only as a check.
+6,"Monthly traffic: months x metrics with a value (current basis), expected 19 x 4",76.0,76.0,PASS,"Apr 2025 - Oct 2026 official releases, ASK / RPK / PAX / PLF. No NULL filled with 0."
+7,"Regional LF: months x regions with a value (current basis), expected 19 x 5",95.0,95.0,PASS,Five SIA route regions per month. Regional ASK / RPK / revenue are NOT published.
+8,"Monthly PLF: RPK/ASK vs published, max |diff| across 19 months (pp)",0.04935748052468103,0.1,PASS,Monthly published PLF ties to RPK/ASK within rounding.
+9,"Monthly YoY: printed change vs recomputed for ASK / RPK / PAX, max |diff| (pp)",0.04982940932449931,0.1,PASS,Rounded to one decimal in the release.
+10,Cross-release restatements: values that differ between a month's own release and next year's prior-year column,0.0,0.0,PASS,"Compared for ASK / RPK / PAX / PLF over the months present in both. INFO = restated, check source."
+11,1H FY26/27: sum of Apr-Sep 2026 monthly ASK vs published half-year ASK (% diff),0.0,0.001,PASS,Monthly releases tie to the half-year disclosure.
+12,1H FY26/27: sum of Apr-Sep 2026 monthly RPK vs published half-year RPK (% diff),0.0,0.001,PASS,Monthly releases tie to the half-year disclosure.
+13,"Sep-2026 SIA ASK: secondary-source figure (12,042.8) vs official monthly release (abs diff, million skm)",0.0,0.05,PASS,The earlier workbook flagged Sep-2026 ASK as secondary-source and unverified; the official PDF is in Raw_Data and now supplies it.
