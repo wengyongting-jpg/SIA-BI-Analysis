@@ -8,10 +8,11 @@ Focus period: 1H FY2026/27 vs 1H FY2025/26 (Apr–Sep). Monthly and regional dat
 
 ## 30-second run
 
-Requires Python 3.8+ and poppler-utils (`pdftotext`); `openpyxl` to regenerate the Excel file; `matplotlib` + `pandas` to regenerate the screenshots. SQL dialect: SQLite 3.35+.
+Requires Python 3.8+ and poppler-utils (`pdftotext`); `openpyxl` to regenerate the Excel file; `matplotlib>=3.7` + `pandas>=2.0` to regenerate the screenshots. SQL dialect: SQLite 3.35+.
 
 ```bash
 python scripts/extract_opstats.py      # parse the 19 official monthly PDFs → CSV
+python scripts/build_seed_from_xlsx.py  # rebuild data/seed/*.csv from the original workbook (optional, seed is committed)
 python scripts/build_db.py             # build sia.db + views + 13 data-quality checks (expect 13/13 PASS)
 python scripts/verify_data.py          # 45 numerical checks (expect 45/45 passed)
 sqlite3 data/sia.db < sql/04_business_questions.sql   # BQ1–BQ5
@@ -56,7 +57,7 @@ Labels: **Fact** = published; **Derived** = computed from published figures; **H
 
 ![Issue priority](dashboard/screenshots/04_priority.png)
 
-Rendered by `scripts/render_screenshots.py` from the SQL views in `exports/`, data through October 2026. The `.pbix` files under `dashboard/` are archived Power BI projects (Apr–Sep data + DAX measures) and are no longer the deliverable.
+Rendered by `scripts/render_screenshots.py` from the SQL views in `exports/`, data through October 2026.
 
 ## Known boundaries
 

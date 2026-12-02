@@ -8,10 +8,11 @@
 
 ## 30 秒运行
 
-依赖：Python 3.8+、poppler-utils（提供 `pdftotext`）；生成 Excel 时另需 `openpyxl`；渲染截图时另需 `matplotlib`、`pandas`。SQL 方言为 SQLite 3.35+。
+依赖：Python 3.8+、poppler-utils（提供 `pdftotext`）；生成 Excel 时另需 `openpyxl`；渲染截图时另需 `matplotlib>=3.7`、`pandas>=2.0`。SQL 方言为 SQLite 3.35+。
 
 ```bash
 python scripts/extract_opstats.py     # 解析 19 份官方月报 → CSV
+python scripts/build_seed_from_xlsx.py  # 从原始星型模型重建 data/seed/*.csv（可选，seed 已提交）
 python scripts/build_db.py            # 建 sia.db + 视图 + 13 项数据质量检查（期望 13/13 PASS）
 python scripts/verify_data.py         # 45 项数值核对（期望 45/45 通过）
 sqlite3 data/sia.db < sql/04_business_questions.sql   # 查看 BQ1–BQ5
@@ -56,7 +57,7 @@ dashboard/screenshots/   最终仪表盘截图（数据更新至 2026-10）
 
 ![问题优先级](dashboard/screenshots/04_priority.png)
 
-截图由 `scripts/render_screenshots.py` 从 `exports/` 的 SQL 视图渲染，数据更新到 2026 年 10 月。`dashboard/` 下的 `.pbix` 为旧版 Power BI 工程存档（4–9 月 + DAX 度量），不再作为交付物。
+截图由 `scripts/render_screenshots.py` 从 `exports/` 的 SQL 视图渲染，数据更新到 2026 年 10 月。
 
 ## 已知边界
 
