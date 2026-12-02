@@ -8,26 +8,27 @@ Focus period: 1H FY2026/27 vs 1H FY2025/26 (Apr–Sep). Monthly and regional dat
 
 ## 30-second run
 
-Requires Python 3.8+ and poppler-utils (`pdftotext`); `openpyxl` only to regenerate the Excel file. SQL dialect: SQLite 3.35+.
+Requires Python 3.8+ and poppler-utils (`pdftotext`); `openpyxl` to regenerate the Excel file; `matplotlib` + `pandas` to regenerate the screenshots. SQL dialect: SQLite 3.35+.
 
 ```bash
 python scripts/extract_opstats.py      # parse the 19 official monthly PDFs → CSV
 python scripts/build_db.py             # build sia.db + views + 13 data-quality checks (expect 13/13 PASS)
 python scripts/verify_data.py          # 45 numerical checks (expect 45/45 passed)
 sqlite3 data/sia.db < sql/04_business_questions.sql   # BQ1–BQ5
-python scripts/export_views.py         # optional: CSV exports for Power BI
+python scripts/export_views.py         # export view CSVs
+python scripts/render_screenshots.py   # render dashboard/screenshots/*.png
 ```
 
 ## Layout
 
 ```
 Raw_Data/     official monthly operating PDFs ×19 and the half-year results sheet
-scripts/      extract / build / verify / export
+scripts/      extract / build / verify / export / render
 sql/          01_schema → 05_data_quality (star model, KPI, priority, BQ, DQ)
 data/         sia.db (SQLite source of truth), extracted CSVs, star-schema Excel
 exports/      view exports as CSV (import-ready for any BI tool)
 docs/         KPI definitions, data dictionary, BQ1–BQ5 findings, recommendations, acceptance, reproduction
-dashboard/    Power BI files (see Known boundaries)
+dashboard/screenshots/   final dashboard PNGs (data through 2026-10)
 ```
 
 ## Evidence
@@ -45,15 +46,23 @@ Labels: **Fact** = published; **Derived** = computed from published figures; **H
 - **Fact · monthly:** RPK growth slows from +5.1% (Apr) to +0.5% (Aug), then recovers to +3.0% / +3.3% (Sep / Oct). Demand-capacity gap peaks at −3.15pp in Jul and narrows to −0.08pp in Oct.
 - **Fact · regions (Apr–Oct load factor YoY):** South West Pacific −3.8pp and East Asia −1.5pp, down in all 7 months; Europe down 5 consecutive months; West Asia & Africa up every month (+3.7pp average).
 
+## Dashboard
+
+![KPI overview](dashboard/screenshots/01_kpi_overview.png)
+
+![Monthly trend](dashboard/screenshots/02_monthly_trend.png)
+
+![Regional performance](dashboard/screenshots/03_regional.png)
+
+![Issue priority](dashboard/screenshots/04_priority.png)
+
+Rendered by `scripts/render_screenshots.py` from the SQL views in `exports/`, data through October 2026. The `.pbix` files under `dashboard/` are archived Power BI projects (Apr–Sep data + DAX measures) and are no longer the deliverable.
+
 ## Known boundaries
 
-1. **Power BI files unchanged.** `.pbix` files in `dashboard/` still contain DAX measures and the earlier Apr–Sep data. To move the dashboard onto the SQL layer, import the CSVs in `exports/` (`v_period_kpi`, `v_monthly_kpi`, `v_region_lf`, etc.) and bind visuals directly to the fields.
-2. **No dashboard screenshots** are included; export PNG/PDF pages from Power BI.
-3. `Raw_Data/Cleaned_Data/` was empty in the uploaded package.
-4. `docs/SIA_BI_Analysis_Workbook.xlsx` monthly sheet covers Apr–Aug only; use `data/sia.db` or the completed star-schema workbook for monthly and regional data.
-5. Only mainline load factor, ASK, RPK and passengers (monthly) and half-year/quarter yield and unit cost are disclosed. There is **no regional or route-level capacity, revenue or cost**, so regional profitability cannot be assessed.
-6. Yield and unit cost are published to 0.1 cent, so the ex-fuel unit-cost change sits inside rounding error and says nothing reliable about non-fuel cost direction.
-7. Priority scores are analyst judgement; issue A should be re-scored once November data is out.
+1. There is no regional or route-level capacity, revenue or cost disclosed, so regional profitability cannot be assessed.
+2. Yield and unit cost are published to 0.1 cent, so the ex-fuel unit-cost change sits inside rounding error and says nothing reliable about non-fuel cost direction.
+3. Priority scores are analyst judgement; issue A should be re-scored once November data is out.
 
 ## Sources
 
