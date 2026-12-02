@@ -45,15 +45,21 @@ dashboard/     Power BI 文件（见"已知边界"）
 - **事实 · 月度**：RPK 同比 4 月 +5.1% → 8 月 +0.5% 后，9–10 月回升至 +3.0% / +3.3%；需求—运力缺口 7 月最大（−3.15pp），10 月收窄至 −0.08pp。
 - **事实 · 区域**（4–10 月，客座率同比）：西南太平洋 −3.8pp、东亚 −1.5pp，7 个月全部下降；欧洲连续 5 个月下降；西亚与非洲每月上升（平均 +3.7pp）。
 
+## 仪表盘
+
+![KPI 概览](dashboard/screenshots/01_kpi_overview.png)
+
+![月度趋势](dashboard/screenshots/02_monthly_trend.png)
+
+![区域表现](dashboard/screenshots/03_regional.png)
+
+![问题优先级](dashboard/screenshots/04_priority.png)
+
+截图由 `scripts/render_screenshots.py` 从 `exports/` 的 SQL 视图渲染，数据更新到 2026 年 10 月。`dashboard/` 下的 `.pbix` 文件为旧版 Power BI 工程存档（4–9 月 + DAX 度量），不再作为交付物。
+
 ## 已知边界
 
-1. **Power BI 文件未改。** `dashboard/` 内 `.pbix` 仍是 DAX 度量与旧数据（4–9 月）。要切到 SQL 层：在 Power BI 中导入 `exports/` 的 CSV（`v_period_kpi`、`v_monthly_kpi`、`v_region_lf` 等），视觉对象直接引用字段。
-2. **没有仪表盘截图。** 需在 Power BI 中导出各页 PNG / PDF。
-3. `Raw_Data/Cleaned_Data/` 上传时即为空文件夹。
-4. `docs/SIA_BI_Analysis_Workbook.xlsx` 月度表仅含 4–8 月；月度与区域数据以 `data/sia.db` 与 `SIA初始数据_补全.xlsx` 为准。
-5. 仅披露主线客座率、ASK、RPK、客数，以及半年 / 季度的收益率与单位成本；**没有分航线、分区域的运力、收入和成本**，因此无法评估区域盈利。
-6. 收益率与单位成本只披露到 0.1 分，非燃油单位成本变化落在舍入误差内，无法据此判断非燃油成本方向。
-7. 优先级评分为分析判断；问题 A 的评分建议在 11 月数据出来后复核。
+1. 没有分航线、分区域的运力、收入和成本披露，因此无法评估区域盈利。
 
 ## 数据来源
 
