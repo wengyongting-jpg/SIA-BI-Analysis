@@ -7,3 +7,6 @@
 # package. The extracted CSVs and data/sia.db are already committed, so
 # reproduction does not require poppler.
 openpyxl>=3.0
+# Only needed to regenerate dashboard/screenshots/*.png (scripts/render_screenshots.py)
+matplotlib>=3.7
+pandas>=2.0
