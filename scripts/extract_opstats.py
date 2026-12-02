@@ -51,9 +51,19 @@ def f(x):
 
 def parse_pdf(path):
     txt = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True, check=True).stdout
-    # keep only the SINGAPORE AIRLINES block (stop at SCOOT)
+    # keep only the SINGAPORE AIRLINES block (stop at SCOOT or GROUP, whichever comes first)
     start = txt.index("SINGAPORE AIRLINES")
-    end = txt.index("SCOOT", start)
+    # Defensive: SCOOT is the standard delimiter, but if SIA ever reorders
+    # the release we also accept "GROUP" or "SIA GROUP" as a fallback cut.
+    candidates = []
+    for marker in ("SCOOT", "SIA GROUP", "GROUP"):
+        try:
+            candidates.append(txt.index(marker, start))
+        except ValueError:
+            pass
+    if not candidates:
+        sys.exit(f"Parse problem in {os.path.basename(path)}: no SCOOT/GROUP delimiter after SINGAPORE AIRLINES")
+    end = min(candidates)
     block = txt[start:end]
     metrics, regions = {}, {}
     for line in block.splitlines():

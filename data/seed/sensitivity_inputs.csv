@@ -5,12 +5,12 @@ Item,Value,Unit,Formula logic / caveat
 1H FY26/27 unit cost,10.4,cents/ask,Source_Data
 1H FY26/27 load factor (published),85.6,%,Source_Data
 1H FY26/27 break-even LF (published),84.6,%,Source_Data
-1H FY25/26 Break-even Gap (published),4.9,pp,KPI_Calc
+1H FY25/26 Break-even Gap (published),4.90000000000001,pp,KPI_Calc
 Value of 1pp load factor at AVERAGE yield,90.272037,S$ million,ASK×1%×yield. Upper bound: marginal passengers usually pay below average yield.
-Actual LF change 1H YoY,-1.1,pp,KPI_Calc
-Revenue equivalent of that LF change at average yield,99.299241,S$ million,Sign: positive = revenue forgone vs prior-year LF. Illustrative only.
-Yield needed to restore prior-year Break-even Gap,12.887237,cents/pkm,Holds LF and unit cost constant: unit cost ÷ (LF − prior gap)
-…as % increase vs actual yield,0.047743,%,What-if arithmetic only
+Actual LF change 1H YoY,-1.10000000000001,pp,KPI_Calc
+Revenue equivalent of that LF change at average yield,99.2992407000008,S$ million,Sign: positive = revenue forgone vs prior-year LF. Illustrative only.
+Yield needed to restore prior-year Break-even Gap,12.8872366790582,cents/pkm,Holds LF and unit cost constant: unit cost ÷ (LF − prior gap)
+…as % increase vs actual yield,0.0477428194356293,%,What-if arithmetic only
 LF needed at actual yield to restore prior-year gap,89.5,%,BELF + prior gap; compare with actual LF to see whether volume alone could close the gap
-Volume share of derived passenger revenue growth,0.186742,%,Log decomposition of RPK growth vs yield growth
-Yield share of derived passenger revenue growth,0.813258,%,Log decomposition
+Volume share of derived passenger revenue growth,0.186742135289845,%,Log decomposition of RPK growth vs yield growth
+Yield share of derived passenger revenue growth,0.813257864710155,%,Log decomposition

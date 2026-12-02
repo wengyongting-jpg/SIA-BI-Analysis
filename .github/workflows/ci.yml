@@ -14,5 +14,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Build database, run data-quality checks, and verify numbers
-        run: python scripts/verify_data.py
+      - name: Install poppler-utils (for pdftotext)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Reproduce from raw PDFs (extract -> build -> verify)
+        run: |
+          python scripts/extract_opstats.py
+          python scripts/build_db.py
+          python scripts/verify_data.py
